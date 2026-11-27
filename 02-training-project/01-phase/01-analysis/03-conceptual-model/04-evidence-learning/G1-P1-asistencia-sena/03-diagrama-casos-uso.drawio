@@ -1,0 +1,99 @@
+<mxfile host="app.diagrams.net" modified="2026-11-24T22:00:00.000Z" agent="Mozilla/5.0" version="24.0.0" type="device">
+  <diagram id="G1_P1_Casos_Uso" name="Diagrama_Casos_Uso_Asistencia_SENA">
+    <mxGraphModel dx="1422" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="980" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sys_box" value="Sistema de Gestión y Toma de Asistencia SENA (SENA Asistencia Inteligente)" style="swimlane;whiteSpace=wrap;html=1;startSize=35;fillColor=#F8FAFC;strokeColor=#0F172A;fontStyle=1;fontSize=14;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="270" y="40" width="860" height="890" as="geometry" />
+        </mxCell>
+        <mxCell id="act_user" value="Usuario Institucional" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#E2E8F0;strokeColor=#1E293B;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="80" width="40" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="act_inst" value="Instructor" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#DCFCE7;strokeColor=#166534;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="330" width="40" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="act_coord" value="Coordinador Académico" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FEF9C3;strokeColor=#854D0E;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="680" width="40" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="act_apr" value="Aprendiz" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#DBEAFE;strokeColor=#1E40AF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="330" width="40" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="act_timer" value="Temporizador del Sistema" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#F3E8FF;strokeColor=#6B21A8;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="140" width="40" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="cu01" value="CU-01 · Autenticar usuario" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontStyle=1;strokeWidth=2;" vertex="1" parent="sys_box">
+          <mxGeometry x="290" y="55" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="cu02" value="CU-02 · Gestionar sesiones de asistencia" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#166534;fontStyle=1;strokeWidth=2;" vertex="1" parent="sys_box">
+          <mxGeometry x="70" y="155" width="270" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="cu03" value="CU-03 · Generar código QR dinámico" style="ellipse;whiteSpace=wrap;html=1;fillColor=#F3E8FF;strokeColor=#6B21A8;fontStyle=1;strokeWidth=2;" vertex="1" parent="sys_box">
+          <mxGeometry x="500" y="155" width="280" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="cu04" value="CU-04 · Registrar asistencia por código QR" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#1E40AF;fontStyle=1;strokeWidth=2;" vertex="1" parent="sys_box">
+          <mxGeometry x="490" y="285" width="290" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="cu05" value="CU-05 · Validar pertenencia y unicidad de asistencia" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontStyle=1;strokeWidth=2;" vertex="1" parent="sys_box">
+          <mxGeometry x="80" y="270" width="280" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="cu06" value="CU-06 · Emitir comprobante digital de asistencia" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontStyle=1;strokeWidth=2;" vertex="1" parent="sys_box">
+          <mxGeometry x="495" y="405" width="285" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="cu07" value="CU-07 · Registrar o corregir asistencia manualmente" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#166534;fontStyle=1;strokeWidth=2;" vertex="1" parent="sys_box">
+          <mxGeometry x="70" y="450" width="290" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="cu08" value="CU-08 · Justificar inasistencia con soporte ([estado == EXCUSADO])" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FEF9C3;strokeColor=#854D0E;fontStyle=1;strokeWidth=2;" vertex="1" parent="sys_box">
+          <mxGeometry x="495" y="510" width="285" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="cu09" value="CU-09 · Consultar historial y alertas de deserción" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#166534;fontStyle=1;strokeWidth=2;" vertex="1" parent="sys_box">
+          <mxGeometry x="75" y="610" width="290" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="cu10" value="CU-10 · Exportar reporte consolidado de asistencia ([solicita descarga Excel/CSV])" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FEF9C3;strokeColor=#854D0E;fontStyle=1;strokeWidth=2;" vertex="1" parent="sys_box">
+          <mxGeometry x="495" y="630" width="290" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="cu11" value="CU-11 · Administrar catálogo de usuarios y fichas" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FEF9C3;strokeColor=#854D0E;fontStyle=1;strokeWidth=2;" vertex="1" parent="sys_box">
+          <mxGeometry x="190" y="760" width="310" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="inc1" value="&lt;&lt;include&gt;&gt;" style="edgeStyle=none;html=1;endArrow=open;endSize=12;dashed=1;strokeColor=#166534;fontStyle=1;strokeWidth=2;" edge="1" parent="sys_box" source="cu02" target="cu03">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc2" value="&lt;&lt;include&gt;&gt;" style="edgeStyle=none;html=1;endArrow=open;endSize=12;dashed=1;strokeColor=#1D4ED8;fontStyle=1;strokeWidth=2;" edge="1" parent="sys_box" source="cu04" target="cu05">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc3" value="&lt;&lt;include&gt;&gt;" style="edgeStyle=none;html=1;endArrow=open;endSize=12;dashed=1;strokeColor=#1D4ED8;fontStyle=1;strokeWidth=2;" edge="1" parent="sys_box" source="cu04" target="cu06">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext1" value="&lt;&lt;extend&gt;&gt;" style="edgeStyle=none;html=1;endArrow=open;endSize=12;dashed=1;strokeColor=#854D0E;fontStyle=1;strokeWidth=2;" edge="1" parent="sys_box" source="cu08" target="cu07">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext2" value="&lt;&lt;extend&gt;&gt;" style="edgeStyle=none;html=1;endArrow=open;endSize=12;dashed=1;strokeColor=#854D0E;fontStyle=1;strokeWidth=2;" edge="1" parent="sys_box" source="cu10" target="cu09">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gen1" value="" style="edgeStyle=none;html=1;endArrow=block;endFill=0;endSize=12;strokeColor=#334155;strokeWidth=2;" edge="1" parent="1" source="act_inst" target="act_user">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gen2" value="" style="edgeStyle=none;html=1;endArrow=block;endFill=0;endSize=12;strokeColor=#334155;strokeWidth=2;" edge="1" parent="1" source="act_coord" target="act_inst">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gen3" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=12;strokeColor=#334155;strokeWidth=2;" edge="1" parent="1" source="act_apr" target="act_user">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1260" y="20" />
+              <mxPoint x="110" y="20" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="as1" style="endArrow=none;html=1;strokeColor=#1E293B;strokeWidth=2;" edge="1" parent="1" source="act_user" target="cu01"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="as2" style="endArrow=none;html=1;strokeColor=#166534;strokeWidth=2;" edge="1" parent="1" source="act_inst" target="cu02"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="as3" style="endArrow=none;html=1;strokeColor=#166534;strokeWidth=2;" edge="1" parent="1" source="act_inst" target="cu07"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="as4" style="endArrow=none;html=1;strokeColor=#166534;strokeWidth=2;" edge="1" parent="1" source="act_inst" target="cu09"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="as5" style="endArrow=none;html=1;strokeColor=#854D0E;strokeWidth=2;" edge="1" parent="1" source="act_coord" target="cu11"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="as6" style="endArrow=none;html=1;strokeColor=#1E40AF;strokeWidth=2;" edge="1" parent="1" source="act_apr" target="cu04"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="as7" style="endArrow=none;html=1;strokeColor=#1E40AF;strokeWidth=2;" edge="1" parent="1" source="act_apr" target="cu09"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="as8" style="endArrow=none;html=1;strokeColor=#6B21A8;strokeWidth=2;" edge="1" parent="1" source="act_timer" target="cu03"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="as9" style="endArrow=none;html=1;strokeColor=#6B21A8;strokeWidth=2;" edge="1" parent="1" source="act_timer" target="cu02"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

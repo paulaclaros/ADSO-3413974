@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1020" width="1500" height="1020">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <rect x="280" y="50" width="900" height="910" fill="#F8FAFC" stroke="#0F172A" stroke-width="3"/>
+  <rect x="280" y="50" width="900" height="42" fill="#0F172A"/>
+  <text x="310" y="78" fill="#FFFFFF" font-family="Arial" font-size="18" font-weight="bold">&lt;&lt;system&gt;&gt; Sistema de Gestión y Toma de Asistencia SENA (Ficha 3413974)</text>
+  <ellipse cx="730" cy="145" rx="160" ry="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
+  <text x="730" y="145" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#0F172A">CU-01 · Autenticar usuario</text>
+  <ellipse cx="475" cy="255" rx="160" ry="38" fill="#DCFCE7" stroke="#166534" stroke-width="2.5"/>
+  <text x="475" y="255" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#0F172A">CU-02 · Gestionar sesiones de asistencia</text>
+  <ellipse cx="965" cy="255" rx="160" ry="38" fill="#F3E8FF" stroke="#6B21A8" stroke-width="2.5"/>
+  <text x="965" y="255" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#0F172A">CU-03 · Generar codigo QR dinamico</text>
+  <ellipse cx="475" cy="395" rx="160" ry="38" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2.5"/>
+  <text x="475" y="395" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#0F172A">CU-05 · Validar pertenencia y unicidad</text>
+  <ellipse cx="965" cy="395" rx="160" ry="38" fill="#DBEAFE" stroke="#1E40AF" stroke-width="2.5"/>
+  <text x="965" y="395" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#0F172A">CU-04 · Registrar asistencia por codigo QR</text>
+  <ellipse cx="965" cy="535" rx="160" ry="38" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2.5"/>
+  <text x="965" y="535" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#0F172A">CU-06 · Emitir comprobante digital</text>
+  <ellipse cx="475" cy="555" rx="160" ry="38" fill="#DCFCE7" stroke="#166534" stroke-width="2.5"/>
+  <text x="475" y="555" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#0F172A">CU-07 · Registrar o corregir asistencia manual</text>
+  <ellipse cx="965" cy="655" rx="160" ry="38" fill="#FEF9C3" stroke="#854D0E" stroke-width="2.5"/>
+  <text x="965" y="655" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#0F172A">CU-08 · Justificar inasistencia con soporte</text>
+  <ellipse cx="475" cy="720" rx="160" ry="38" fill="#DCFCE7" stroke="#166534" stroke-width="2.5"/>
+  <text x="475" y="720" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#0F172A">CU-09 · Consultar historial y alertas desercion</text>
+  <ellipse cx="965" cy="775" rx="160" ry="38" fill="#FEF9C3" stroke="#854D0E" stroke-width="2.5"/>
+  <text x="965" y="775" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#0F172A">CU-10 · Exportar reporte consolidado</text>
+  <ellipse cx="600" cy="885" rx="160" ry="38" fill="#FEF9C3" stroke="#854D0E" stroke-width="2.5"/>
+  <text x="600" y="885" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#0F172A">CU-11 · Administrar catalogo de usuarios y fichas</text>
+</svg>
