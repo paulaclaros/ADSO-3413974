@@ -61,7 +61,7 @@ Fecha límite: **el sábado 28 de noviembre de 2026 a las 6:00 a. m.** · Criter
 - [x] Declaro que lo que tomé de mi equipo o de otra fuente está identificado en la sección 2.
 - [x] Entiendo que el sábado 28 de noviembre de 2026 el instructor me hará **3 preguntas orales** sobre mis productos (una del producto 1, una del producto 2 y una tercera a su elección) y que, si respondo bien menos de 2, el producto sobre el que fallé queda con tope de 50.
 
-Firma (usuario de GitHub y fecha): `@paulaclaros` · `2026-11-26`
+Firma (usuario de GitHub y fecha): `@paulaclaros` · `2026-11-27` (Commits realizados el `2026-11-26` y `2026-11-27`)
 
 ## 7. Uso de inteligencia artificial
 
