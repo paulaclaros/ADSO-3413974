@@ -1,0 +1,14 @@
+<mxfile host="app.diagrams.net" modified="2026-11-27T23:10:00.000Z" agent="Mozilla/5.0" version="24.0.0" type="device">
+  <diagram id="G2_P1_Despliegue" name="G2_P1_Despliegue">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="950" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nd1" value="&lt;&lt;device&gt;&gt; Nodo 1: Celular del Aprendiz&lt;br&gt;Entorno: Navegador Movil (Android / iOS)&lt;br&gt;Artefactos alojados:&lt;br&gt;- portal-movil-qr.html&lt;br&gt;- app-scanner-client.js" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=0;fontSize=12;" vertex="1" parent="1"><mxGeometry x="60" y="100" width="340" height="150" as="geometry"/></mxCell>
+        <mxCell id="nd2" value="&lt;&lt;device&gt;&gt; Nodo 2: PC / Proyector Instructor&lt;br&gt;Entorno: Navegador Web Salon SENA&lt;br&gt;Artefactos alojados:&lt;br&gt;- dashboard-instructor.html&lt;br&gt;- qr-projector-live.js&lt;br&gt;- reportes-export.js" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=0;fontSize=12;" vertex="1" parent="1"><mxGeometry x="60" y="450" width="340" height="165" as="geometry"/></mxCell>
+        <mxCell id="nd3" value="&lt;&lt;executionEnvironment&gt;&gt; Nodo 3: Servidor Node.js&lt;br&gt;Entorno: Node.js v22 LTS (Servidor Centro SENA)&lt;br&gt;Artefactos alojados:&lt;br&gt;- server.js (API REST)&lt;br&gt;- auth-scrypt.js (RNF-01)&lt;br&gt;- qr-rotator-service.js (RNF-02)&lt;br&gt;- attendance-engine.js (RNF-03)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=0;fontSize=12;" vertex="1" parent="1"><mxGeometry x="560" y="100" width="560" height="200" as="geometry"/></mxCell>
+        <mxCell id="nd4" value="&lt;&lt;databaseServer&gt;&gt; Nodo 4: Servidor Base de Datos SQL&lt;br&gt;Entorno: Motor Relacional SQLite 3 / PostgreSQL&lt;br&gt;Artefactos alojados:&lt;br&gt;- asistencia.sqlite (9 tablas normalizadas 3FN)&lt;br&gt;- backup-diario.sh (Respaldo cifrado diario)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=0;fontSize=12;" vertex="1" parent="1"><mxGeometry x="560" y="450" width="560" height="165" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

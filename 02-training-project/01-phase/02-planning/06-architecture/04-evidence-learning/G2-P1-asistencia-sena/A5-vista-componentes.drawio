@@ -1,0 +1,17 @@
+<mxfile host="app.diagrams.net" modified="2026-11-27T23:10:00.000Z" agent="Mozilla/5.0" version="24.0.0" type="device">
+  <diagram id="G2_P1_Componentes" name="G2_P1_Componentes">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="950" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cp1" value="&lt;&lt;component&gt;&gt; CompInterfazWebUI&lt;br&gt;Requiere: IAuthAPI, ISesionesQrAPI,&lt;br&gt;IAsistenciaAPI, IReportesAPI, ICatalogoAPI" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=0;fontSize=12;" vertex="1" parent="1"><mxGeometry x="430" y="60" width="340" height="105" as="geometry"/></mxCell>
+        <mxCell id="cp2" value="&lt;&lt;component&gt;&gt; CompAutenticacionSeguridad&lt;br&gt;Provee: IAuthAPI, IValidadorSesion&lt;br&gt;Clases: Usuario, Instructor, Aprendiz, Coordinador" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=0;fontSize=12;" vertex="1" parent="1"><mxGeometry x="60" y="245" width="330" height="115" as="geometry"/></mxCell>
+        <mxCell id="cp3" value="&lt;&lt;component&gt;&gt; CompGestionSesionesQR&lt;br&gt;Provee: ISesionesQrAPI, IVerificadorTokenQR&lt;br&gt;Clases: SesionAsistencia, GeneradorTokenQR" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=0;fontSize=12;" vertex="1" parent="1"><mxGeometry x="435" y="245" width="330" height="115" as="geometry"/></mxCell>
+        <mxCell id="cp4" value="&lt;&lt;component&gt;&gt; CompCatalogoAcademico&lt;br&gt;Provee: ICatalogoAPI, IConsultaCatalogo&lt;br&gt;Clases: Ficha, Competencia, Ambiente" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=0;fontSize=12;" vertex="1" parent="1"><mxGeometry x="810" y="245" width="330" height="115" as="geometry"/></mxCell>
+        <mxCell id="cp5" value="&lt;&lt;component&gt;&gt; CompMotorAsistencia&lt;br&gt;Provee: IAsistenciaAPI&lt;br&gt;Clases: RegistroAsistencia, ExcusaSoporte,&lt;br&gt;IEstrategiaRegistro, EstrategiaQR, EstrategiaManual" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=0;fontSize=12;" vertex="1" parent="1"><mxGeometry x="190" y="435" width="380" height="125" as="geometry"/></mxCell>
+        <mxCell id="cp6" value="&lt;&lt;component&gt;&gt; CompReportesAlertas&lt;br&gt;Provee: IReportesAPI&lt;br&gt;Clases: ExportadorReporte, ExportadorExcel, ExportadorCsv" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=0;fontSize=12;" vertex="1" parent="1"><mxGeometry x="640" y="435" width="390" height="125" as="geometry"/></mxCell>
+        <mxCell id="cp7" value="&lt;&lt;component&gt;&gt; CompPersistenciaSQL&lt;br&gt;Provee: IRepositorioUsuarios, IRepositorioSesiones, IRepositorioAsistencias, IRepositorioCatalogos" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=0;fontSize=12;" vertex="1" parent="1"><mxGeometry x="190" y="625" width="840" height="100" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

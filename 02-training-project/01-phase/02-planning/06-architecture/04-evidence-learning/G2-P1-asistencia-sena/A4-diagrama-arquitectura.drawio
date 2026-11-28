@@ -1,0 +1,14 @@
+<mxfile host="app.diagrams.net" modified="2026-11-27T23:10:00.000Z" agent="Mozilla/5.0" version="24.0.0" type="device">
+  <diagram id="G2_P1_Arquitectura" name="G2_P1_Arquitectura">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="950" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="l1" value="Capa 1: Presentacion Web y Movil (Material Design 3 / HTML5 / CSS3 / JS)&lt;br&gt;- Vista Proyector Instructor (Dashboard, QR 20s, Lista en Vivo, Reportes) | Portal Movil Aprendiz (Reserva 2 min y Recibo REC)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=0;fontSize=12;" vertex="1" parent="1"><mxGeometry x="120" y="65" width="960" height="110" as="geometry"/></mxCell>
+        <mxCell id="l2" value="Capa 2: Controladores y Enrutador API REST (HTTP / JSON)&lt;br&gt;- /api/auth (Login Bearer Token) | /api/sessions (Apertura y Rotacion QR) | /api/attendances (Registro QR y Manual) | /api/reports" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=0;fontSize=12;" vertex="1" parent="1"><mxGeometry x="120" y="240" width="960" height="110" as="geometry"/></mxCell>
+        <mxCell id="l3" value="Capa 3: Logica de Negocio, Dominio y Patrones GoF&lt;br&gt;- SesionAsistencia y GeneradorTokenQR (RNF-02) | Strategy: EstrategiaRegistroQR y EstrategiaRegistroManual | Factory: Exportador (.xls/.csv)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=0;fontSize=12;" vertex="1" parent="1"><mxGeometry x="120" y="415" width="960" height="120" as="geometry"/></mxCell>
+        <mxCell id="l4" value="Capa 4: Acceso a Datos y Persistencia Relacional SQL (Prepared Statements)&lt;br&gt;- Repositorios DAO con transacciones ACID, llaves foraneas ON DELETE, restriccion UNIQUE(id_sesion, id_aprendiz) (RNF-03) y hash scrypt (RNF-01)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontStyle=0;fontSize=12;" vertex="1" parent="1"><mxGeometry x="120" y="595" width="960" height="115" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
