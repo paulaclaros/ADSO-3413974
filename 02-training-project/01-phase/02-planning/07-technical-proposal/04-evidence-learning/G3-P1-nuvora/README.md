@@ -9,7 +9,7 @@
 | Ficha | 3413974 |
 | Variante del escenario asignada (A, B, C o D) | **A** *(60 usuarios totales, 15 concurrentes, 1 sede, 99,0 % disponibilidad, tope $45.000.000 — elegida por coincidir con 1 sede de San Pedro Plaza y 99,0 % de RNF06 del SRS; parametrizada en Excel para ajuste inmediato)* |
 | Caso de estudio (nombre del proyecto de mi fork) | **Nuvora** — Ecosistema Digital de Promociones, Directorio y Plazoleta de Comidas (Centro Comercial San Pedro Plaza) |
-| Fecha de la última actualización | `2026-12-01` |
+| Fecha de la última actualización | `2026-12-02` |
 | Plazo de entrega | A más tardar el sábado 5 de diciembre de 2026 a las 6:00 a. m. |
 
 ## 2. Qué reutilicé de mi trabajo del año
@@ -55,8 +55,8 @@
 
 | Fecha | Qué hice ese día | Commits |
 |---|---|---|
-| `2026-12-01` | Elaboración de formato de ficha (`A1`), 4 fichas técnicas de Nuvora (`A2`), referente legal (`A3`), dimensionamiento de licencias (`A4`), condiciones técnicas (`A5`) y Excel económico preliminar (`A6`). | Commit 1 y Commit 2 de `G3-P1-nuvora` |
-| `2026-12-02` | Revisión cruzada de cifras de `G3-P1` contra el comparativo de proveedores y presupuesto de `G3-P2`, y verificación final del `README.md`. | Commit 3 de `G3-P1-nuvora` *(programado para Día 2)* |
+| `2026-12-01` | Elaboración de formato de ficha (`A1`), 4 fichas técnicas de Nuvora (`A2`), referente legal (`A3`), dimensionamiento de licencias (`A4`), condiciones técnicas (`A5`) y Excel económico preliminar (`A6`). | `c069132`, `ea24ed9` |
+| `2026-12-02` | Actualización cruzada del parámetro `RPO` y capacidad de almacenamiento en `A5` frente a la validación v1.1 de `G3-P2` y verificación final del `README.md`. | Commit 3 (`2026-12-02`) |
 
 ## 7. Fuentes consultadas
 
