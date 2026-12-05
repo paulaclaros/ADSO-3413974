@@ -9,7 +9,7 @@
 | Ficha | 3413974 |
 | Variante del escenario asignada (A, B, C o D) | **A** *(60 usuarios totales, 15 concurrentes, 1 sede, 99,0 % disponibilidad, tope $45.000.000 — elegida por coincidir con 1 sede de San Pedro Plaza y 99,0 % de RNF06 del SRS; parametrizada en Excel para ajuste inmediato)* |
 | Caso de estudio (nombre del proyecto de mi fork) | **Nuvora** — Ecosistema Digital de Promociones, Directorio y Plazoleta de Comidas (Centro Comercial San Pedro Plaza) |
-| Fecha de la última actualización | `2026-12-02` |
+| Fecha de la última actualización | `2026-12-05` |
 | Plazo de entrega | A más tardar el sábado 5 de diciembre de 2026 a las 6:00 a. m. |
 
 ## 2. Qué reutilicé de mi trabajo del año
@@ -56,7 +56,8 @@
 | Fecha | Qué hice ese día | Commits |
 |---|---|---|
 | `2026-12-01` | Elaboración de formato de ficha (`A1`), 4 fichas técnicas de Nuvora (`A2`), referente legal (`A3`), dimensionamiento de licencias (`A4`), condiciones técnicas (`A5`) y Excel económico preliminar (`A6`). | `c069132`, `ea24ed9` |
-| `2026-12-02` | Actualización cruzada del parámetro `RPO` y capacidad de almacenamiento en `A5` frente a la validación v1.1 de `G3-P2` y verificación final del `README.md`. | Commit 3 (`2026-12-02`) |
+| `2026-12-02` | Actualización cruzada del parámetro `RPO` y capacidad de almacenamiento en `A5` frente a la validación v1.1 de `G3-P2` y verificación final del `README.md`. | `37c1582` |
+| `2026-12-05` | Verificación final pre-entrega del Anexo C (mínimos, fórmulas vivas del Excel `A6`, enlaces y vigencia de fuentes legales antes de las 6:00 a. m.). | Commit de cierre (`2026-12-05`) |
 
 ## 7. Fuentes consultadas
 
@@ -81,4 +82,11 @@ Declaro que este producto es de mi autoría, que lo elaboré reutilizando y ajus
 
 Declaro además que no incluí datos personales reales ni documentos reales de terceros en este repositorio público.
 
-Usuario de GitHub: `@paulaclaros` · Fecha: `2026-12-01`
+Usuario de GitHub: `@paulaclaros` · Fecha: `2026-12-05`
+
+## 10. Lista de chequeo final pre-entrega (Anexo C de `Rubricas_G3.md`)
+
+- [x] Carpeta `G3-P1-nuvora/` ubicada en `02-training-project/01-phase/02-planning/07-technical-proposal/04-evidence-learning/`.
+- [x] `README.md` diligenciado con la plantilla oficial y sin datos personales reales.
+- [x] Mínimos verificados: 1 formato de 14 campos (`A1`), 4 fichas con 7 características medibles sin marca (`A2`), 5 referentes legales/técnicos oficiales (`A3`), 7 componentes y 7 dependencias (`A4`), 7 parámetros técnicos (`A5`) y Excel con 85 fórmulas vivas (`A6`).
+- [x] Commits propios repartidos en 3 días distintos (`2026-12-01`, `2026-12-02` y `2026-12-05`) antes de las 6:00 a. m. del sábado 5 de diciembre.
