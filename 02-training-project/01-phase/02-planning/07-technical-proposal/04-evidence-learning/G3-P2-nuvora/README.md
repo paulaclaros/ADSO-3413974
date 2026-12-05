@@ -9,7 +9,7 @@
 | Ficha | 3413974 |
 | Variante del escenario asignada (A, B, C o D) | **A** *(60 usuarios totales, 15 concurrentes, 1 sede, 99,0 % disponibilidad, tope $45.000.000 — coherente al 100 % con `G3-P1-nuvora`)* |
 | Caso de estudio (nombre del proyecto de mi fork) | **Nuvora** — Ecosistema Digital de Promociones, Directorio y Plazoleta de Comidas (Centro Comercial San Pedro Plaza) |
-| Fecha de la última actualización | `2026-12-02` |
+| Fecha de la última actualización | `2026-12-05` |
 | Plazo de entrega | A más tardar el sábado 5 de diciembre de 2026 a las 6:00 a. m. |
 
 ## 2. Qué reutilicé de mi trabajo del año
@@ -60,7 +60,8 @@
 | Fecha | Qué hice ese día | Commits |
 |---|---|---|
 | `2026-12-01` | Comparativo de proveedores (`B1`), libro Excel de presupuesto, matriz de riesgos y ruta crítica (`B2`), diagrama de arquitectura/despliegue y propuesta técnica v1.0 (`B3`). | `296b502`, `e006485` |
-| `2026-12-02` | Presentación a la contraparte (`B4`), acta de validación (`B5`), lista de contrato/TDR/ANS (`B6`), propuesta ajustada v1.1 (`B7`), mejora del diagrama `B3` y cierre final de `README.md`. | Commits 3 y 4 (`2026-12-02`) |
+| `2026-12-02` | Presentación a la contraparte (`B4`), acta de validación (`B5`), lista de contrato/TDR/ANS (`B6`), propuesta ajustada v1.1 (`B7`), mejora del diagrama `B3` y cierre final de `README.md`. | `7dc54ca`, `4b22844` |
+| `2026-12-05` | Verificación final pre-entrega del Anexo C (consistencia numérica entre `G3-P1`, `B2` y `B7`, fórmulas vivas, acta fechada antes de entrega y enlaces en GitHub). | Commit de cierre (`2026-12-05`) |
 
 ## 7. Fuentes consultadas
 
@@ -84,4 +85,11 @@ Declaro que este producto es de mi autoría, que lo elaboré reutilizando y ajus
 
 Declaro además que no incluí datos personales reales ni documentos reales de terceros en este repositorio público.
 
-Usuario de GitHub: `@paulaclaros` · Fecha: `2026-12-01`
+Usuario de GitHub: `@paulaclaros` · Fecha: `2026-12-05`
+
+## 10. Lista de chequeo final pre-entrega (Anexo C de `Rubricas_G3.md`)
+
+- [x] Carpeta `G3-P2-nuvora/` ubicada en `02-training-project/01-phase/02-planning/07-technical-proposal/04-evidence-learning/`.
+- [x] `README.md` diligenciado con la plantilla oficial y sin datos personales reales.
+- [x] Mínimos verificados: 2 categorías × 3 proveedores reales con TCO 36m (`B1`), Excel con 233 fórmulas vivas (`B2`), propuesta v1.0 de 12 secciones + diagrama `.drawio`/`.png` + 7 riesgos + EDT de 12 tareas con ruta crítica (`B3`), presentación de 10 diapositivas (`B4`), acta fechada `2026-12-01` con 5 sugerencias (`B5`), contrato 14 ítems + TDR 8 ítems + ANS 4 métricas (`B6`) y propuesta v1.1 con control de cambios (`B7`).
+- [x] Commits propios repartidos en 3 días distintos (`2026-12-01`, `2026-12-02` y `2026-12-05`) antes de las 6:00 a. m. del sábado 5 de diciembre.
